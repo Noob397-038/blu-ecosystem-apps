@@ -1,0 +1,23 @@
+Blu Docs — ব্লু ডকস
+Version 1.0.0 · com.oceanblu.docs
+
+© 2026 OceanBlu Technologies & Ventures Ltd. All rights reserved.
+Blu Docs is made by and belongs to OceanBlu Technologies & Ventures Ltd.,
+as do Blu AOS and Blu.
+
+Authors (as in Blu AOS's NOTICE.md)
+  Hasibul Alam Siam (lead)
+  Sikhon (visionary lead)
+  Rafid Sharker
+  Shahriar
+  All Mokite Khandaker Nayeem
+
+Built with
+  openpyxl 3.1.5 — MIT licence, © 2010 openpyxl (licenses/openpyxl/)
+  et_xmlfile 2.0.0 — MIT licence, © 2010 openpyxl (licenses/et_xmlfile/)
+  Python 3.14 and PyQt6 (Qt 6), from Blu AOS's own system, each under its
+  own licence there.
+
+Microsoft Excel, Word and PowerPoint are trademarks of Microsoft
+Corporation; Blu Docs writes files in their Office Open XML formats
+(ECMA-376) and is not made or endorsed by Microsoft.

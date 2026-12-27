@@ -1,0 +1,15 @@
+{
+ "id": "com.oceanblu.docs",
+ "version": "1.0.0",
+ "name": {"en": "Blu Docs", "bn": "ব্লু ডকস"},
+ "summary": {"en": "Sheets, documents and slides that Office opens, with Blu's help",
+             "bn": "Blu-এর সাহায্যে শিট, ডকুমেন্ট ও স্লাইড, যা Office-এ খোলে"},
+ "changes": {"en": "First version: Excel sheets with formulas, charts and frozen headers; Word documents with headings, lists, tables, pictures and page numbers; PowerPoint slides with pictures and charts; and Blu making any of them from your text or file.",
+             "bn": "প্রথম সংস্করণ: সূত্র, চার্ট ও স্থির শিরোনামসহ Excel শিট; শিরোনাম, তালিকা, টেবিল, ছবি ও পৃষ্ঠা নম্বরসহ Word ডকুমেন্ট; ছবি ও চার্টসহ PowerPoint স্লাইড; আর আপনার লেখা বা ফাইল থেকে এর যেকোনোটি Blu তৈরি করে দেয়।"},
+ "category": "documents",
+ "publisher": {"id": "oceanblu", "name": "OceanBlu Technologies & Ventures Ltd."},
+ "access": ["blu.work", "files.pick", "files.write:Documents", "notices"],
+ "bluaos": {"generation": 1, "min_build": 29, "needs_blu": true, "min_blu": 6},
+ "entry": {"run": "bin/blu-docs", "args": []},
+ "files": ["bin", "lib", "NOTICE"]
+}

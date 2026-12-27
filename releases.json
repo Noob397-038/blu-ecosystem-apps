@@ -1,0 +1,14 @@
+[
+ {
+  "id": "com.oceanblu.docs",
+  "version": "1.0.0",
+  "file": "com.oceanblu.docs-1.0.0.bluapp",
+  "sha256": "956c923bc053589205cd2d2dd26be1e847137ad53ce5289d11afabeeac7eb555",
+  "size": 1423360,
+  "signer": "1df03283dc4c0900",
+  "test": true,
+  "made": "2026-11-04T20:56:47+06:00",
+  "commit": "8d536072d5eb2582b9b6cf479e62fbc2a610106e",
+  "server": "builder@appserver.local:/srv/blu-apps/packages/com.oceanblu.docs-1.0.0.bluapp"
+ }
+]

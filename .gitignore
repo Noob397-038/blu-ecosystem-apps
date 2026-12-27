@@ -1,0 +1,10 @@
+.venv/
+dist/
+build/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Private keys never live here (they are in ~/bluaos-build/keys/); refuse them anyway.
+*.key
+*.pem
+!keys/*.pub
